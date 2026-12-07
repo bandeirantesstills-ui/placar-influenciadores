@@ -503,8 +503,8 @@ details.como .pop b{color:#fff}
 const CONFIG = {
   meses: [
     { id: "2026-10", nome: "Outubro",  curto: "Out", metaEngaja: 90, conectaATMin: 50, fechado: "09/11" },   /* outubro: Bateu, Levou com 90% (decisão de 28/10) */
-    { id: "2026-11", nome: "Novembro", curto: "Nov", conectaATMin: 50, bonusNaoCadastrado: false },   /* novembro: sem prêmio extra para cliente não cadastrado */   /* novembro: Engaja volta a 100%; Conecta da AT a partir de 50% */
-    { id: "2026-12", nome: "Dezembro", curto: "Dez", conectaATMin: 50 }   /* dezembro: Conecta da AT a partir de 50% (05/11) */
+    { id: "2026-11", nome: "Novembro", curto: "Nov", conectaATMin: 50, bonusNaoCadastrado: false, fechado: "07/12" },   /* novembro: sem prêmio extra para cliente não cadastrado */   /* novembro: Engaja volta a 100%; Conecta da AT a partir de 50% */
+    { id: "2026-12", nome: "Dezembro", curto: "Dez", conectaATMin: 50, bonusNaoCadastrado: false, engajaSemTrava: true }   /* dezembro: Engaja sem trava (07/12) */   /* dezembro: Conecta da AT a partir de 50% (05/11) */
   ],
   pasta: "dados",
   arquivo: id => `placar-${id}.json`
@@ -567,7 +567,8 @@ const nomeBonito = s => String(s).toLowerCase().replace(/(^|\s)(\S)/g,(m,a,b)=>a
 /* =========================================================
    CÁLCULO
    ========================================================= */
-function calcularMes(P, meta = REGRAS.bateu, conATmin = REGRAS.conectaAT.min){
+function calcularMes(P, meta = REGRAS.bateu, conATmin = REGRAS.conectaAT.min, engTrava = REGRAS.engaja.trava){
+  const regraEng = { min: REGRAS.engaja.min, trava: engTrava };   /* dezembro: Engaja sem trava (Infinity) */
   const regraAT = { min: conATmin, trava: REGRAS.conectaAT.trava };   /* GC AT: Conecta pelo Ades (outubro: a partir de 50%) */
   const perto = meta - (REGRAS.bateu - REGRAS.perto);   /* "perto de bater" = 5 p.p. abaixo da meta */
   const linhasGC = SIGLAS.map(g => {
@@ -575,7 +576,7 @@ function calcularMes(P, meta = REGRAS.bateu, conATmin = REGRAS.conectaAT.min){
     const val = x => (typeof x === "number" && isFinite(x)) ? x : null;
     const eng = val(d.eng), con = val(d.con), ati = val(d.ati), still = val(d.still);
     const regraCon = g === "AT" ? regraAT : REGRAS.conecta;
-    const pE = pontos(eng, REGRAS.engaja), pC = pontos(con, regraCon), pA = pontos(ati, REGRAS.ativa);
+    const pE = pontos(eng, regraEng), pC = pontos(con, regraCon), pA = pontos(ati, REGRAS.ativa);
     return { g, eng, con, ati, still, pE, pC, pA, total: pE+pC+pA, regraCon, detCon: d.conecta || null,
              pesoEng: val(d.pesoEng), pesoStill: val(d.pesoStill),
              pessoas: Array.isArray(d.equipe) ? d.equipe : [] };
@@ -591,7 +592,7 @@ function calcularMes(P, meta = REGRAS.bateu, conATmin = REGRAS.conectaAT.min){
     else if (l.total > 0) l.status = "ne";
     else l.status = "abx";
   });
-  return { linhas: linhasGC, rei, elegiveis, meta, perto, conATmin };
+  return { linhas: linhasGC, rei, elegiveis, meta, perto, conATmin, regraEng };
 }
 
 function calcularTrimestre(meses){
@@ -639,7 +640,7 @@ function barra(nome, cor, p, pts, regra, det, semPts){
     <div class="barra" role="img" aria-label="${nome}: ${pct(p)} de atingimento, mínimo ${regra.min}%, trava ${regra.trava}%">
       <span class="fill" style="width:${p===null?0:pos(Math.min(p,130))};background:${cor}"></span>
       <span class="mk min" style="left:${pos(regra.min)}"></span>
-      ${regra.trava !== 130 ? `<span class="mk trv" style="left:${pos(regra.trava)}"></span>` : `<span class="mk cem" style="left:${pos(100)}"></span><span class="mk trv" style="left:calc(100% - 2px)"></span>`}
+      ${regra.trava === Infinity ? `<span class="mk cem" style="left:${pos(100)}"></span>` : regra.trava !== 130 ? `<span class="mk trv" style="left:${pos(regra.trava)}"></span>` : `<span class="mk cem" style="left:${pos(100)}"></span><span class="mk trv" style="left:calc(100% - 2px)"></span>`}
     </div>
     ${det ? `<div class="det">${det}</div>` : ""}
   </div>`;
@@ -753,7 +754,7 @@ function vistaRanking(){
         <td class="pt">${ptsTxt(l.total)}</td><td>${pct(l.engAc)}${mini(l.engAc,COR.engaja)}</td><td>${l.rank}º</td><td>${pill(l.status)}</td></tr>`).join("")}</tbody></table>`;
   }
   return `<div class="vista-rk"><div class="vista-head"><h2>Ranking ${c.tri ? "do trimestre" : "de " + c.nome}<small>Toque em uma Gerência para ver os detalhes.</small></h2>
-      <details class="como"><summary>ⓘ Como pontua</summary><div class="pop"><b>1% de atingimento = 1 ponto.</b> Engaja (Del Valle Frut) e Ativa pontuam a partir de 90% e travam em 130. Conecta pontua a partir de 50% e trava em 100 (GC AT: Ades TT, a partir de ${c.tri ? "50%" : c.m.calc.conATmin + "%"}). Abaixo do mínimo, o pilar vale 0. Desempate: maior % de volume de Still. <b>Bateu, Levou</b>: Engaja a partir de ${c.tri ? "100% (outubro: 90%)" : c.m.calc.meta + "%"}. Quem fica a centésimos da meta aparece arredondado para baixo (não bateu).</div></details></div>
+      <details class="como"><summary>ⓘ Como pontua</summary><div class="pop"><b>1% de atingimento = 1 ponto.</b> ${!c.tri && c.m.calc.regraEng.trava === Infinity ? "Engaja (Del Valle Frut) pontua a partir de 90%, <b>sem trava</b> neste mês. Ativa pontua a partir de 90% e trava em 130." : "Engaja (Del Valle Frut) e Ativa pontuam a partir de 90% e travam em 130" + (c.tri ? " (dezembro: Engaja sem trava)." : ".")} Conecta pontua a partir de 50% e trava em 100 (GC AT: Ades TT, a partir de ${c.tri ? "50%" : c.m.calc.conATmin + "%"}). Abaixo do mínimo, o pilar vale 0. Desempate: maior % de volume de Still. <b>Bateu, Levou</b>: Engaja a partir de ${c.tri ? "100% (outubro: 90%)" : c.m.calc.meta + "%"}. Quem fica a centésimos da meta aparece arredondado para baixo (não bateu).</div></details></div>
     <section class="dash" style="margin-top:0"><div class="tabela-wrap" style="margin-top:0">${tabela}</div></section></div>`;
 }
 
@@ -910,7 +911,7 @@ function cartaoDetalhe(g){
   if (!c.tri){
     return `${l.status==="rei" ? `<span class="rib">👑 INFLUENCIADOR DO MÊS</span>` : ""}${cab}
       <div class="linha-st">${pill(l.status)}<span class="total">${f1(l.total)} <span>pontos</span></span></div>
-      ${barra("ENGAJA", COR.engaja, l.eng, l.pE, REGRAS.engaja, "Del Valle Frut")}
+      ${barra("ENGAJA", COR.engaja, l.eng, l.pE, c.m.calc.regraEng, "Del Valle Frut" + (c.m.calc.regraEng.trava === Infinity ? " · <b>sem trava neste mês</b>: todo % acima de 90 vira ponto" : ""))}
       ${barra("CONECTA", COR.conecta, l.con, l.pC, l.regraCon, detConecta(l, c.m.bonusNaoCadastrado !== false))}
       ${barra("ATIVA", COR.ativa, l.ati, l.pA, REGRAS.ativa, esc(c.m.ativaUsada) + (c.m.ativaHerdada ? " (produto a confirmar)" : ""))}
       <div class="legenda"><span><i style="background:rgba(255,255,255,.75)"></i>mínimo para pontuar</span><span><i style="background:var(--yellow)"></i>trava</span><span><i style="background:rgba(255,255,255,.35);width:1px"></i>100%</span></div>
@@ -1041,7 +1042,7 @@ function processar(){
     m.dataVol = P.dataVolume ? new Date(P.dataVolume) : m.dataVol;
     m.dataMis = P.dataMissao ? new Date(P.dataMissao) : null;
     (P.avisos || []).forEach(a => STATE.avisos.push(String(a).startsWith(m.nome) ? a : `${m.nome} · ${a}`));
-    m.calc = calcularMes(P, m.metaEngaja || REGRAS.bateu, m.conectaATMin || REGRAS.conectaAT.min);
+    m.calc = calcularMes(P, m.metaEngaja || REGRAS.bateu, m.conectaATMin || REGRAS.conectaAT.min, m.engajaSemTrava ? Infinity : REGRAS.engaja.trava);
   });
   STATE.tri = calcularTrimestre(STATE.meses);
   const comDados = STATE.meses.filter(m => m.calc);

@@ -3,16 +3,16 @@
  "mes": "2026-12",
  "ativa": "Powerade",
  "ativaAConfirmar": false,
- "dataVolume": "2026-12-10T18:58:26.000Z",
- "dataMissao": "2026-12-10T18:58:26.000Z",
- "geradoEm": "2026-12-10T18:58:56.000Z",
+ "dataVolume": "2026-12-10T20:32:08.000Z",
+ "dataMissao": "2026-12-10T20:32:08.000Z",
+ "geradoEm": "2026-12-10T20:32:37.000Z",
  "avisos": [],
  "gcs": {
   "G1": {
-   "eng": 14.586452,
+   "eng": 14.968585,
    "con": 6.0,
-   "ati": 27.421446,
-   "still": 23.47162,
+   "ati": 28.00425,
+   "still": 23.952186,
    "pesoEng": 18501.456,
    "pesoStill": 116511.68,
    "conecta": {
@@ -38,17 +38,17 @@
    ]
   },
   "G2": {
-   "eng": 30.704706,
-   "con": 8.5106383,
-   "ati": 51.491128,
-   "still": 30.058563,
+   "eng": 35.697558,
+   "con": 19.148936,
+   "ati": 60.802771,
+   "still": 34.972951,
    "pesoEng": 32279.462,
    "pesoStill": 40091.91,
    "conecta": {
     "tipo": "missao",
-    "total": 4,
-    "nao": 1,
-    "online": 2,
+    "total": 9,
+    "nao": 4,
+    "online": 7,
     "base": 47
    },
    "equipe": [
@@ -67,10 +67,10 @@
    ]
   },
   "G3": {
-   "eng": 19.16052,
+   "eng": 18.417448,
    "con": 6.3829787,
-   "ati": 21.109684,
-   "still": 31.264929,
+   "ati": 22.010466,
+   "still": 31.796216,
    "pesoEng": 1872.9889,
    "pesoStill": 17753.308,
    "conecta": {
@@ -96,10 +96,10 @@
    ]
   },
   "AP": {
-   "eng": 24.683452,
+   "eng": 25.444701,
    "con": 8.4745763,
-   "ati": 51.924079,
-   "still": 44.611967,
+   "ati": 53.433106,
+   "still": 48.580897,
    "pesoEng": 3659.7414,
    "pesoStill": 24558.037,
    "conecta": {
@@ -125,10 +125,10 @@
    ]
   },
   "AN": {
-   "eng": 17.335767,
+   "eng": 17.681854,
    "con": 5.2631579,
-   "ati": 20.413471,
-   "still": 19.493228,
+   "ati": 20.627001,
+   "still": 20.026884,
    "pesoEng": 26390.558,
    "pesoStill": 52821.429,
    "conecta": {
@@ -175,10 +175,10 @@
    ]
   },
   "SL": {
-   "eng": 18.354968,
+   "eng": 18.54235,
    "con": 0.0,
-   "ati": 35.346066,
-   "still": 24.995937,
+   "ati": 36.519555,
+   "still": 25.303531,
    "pesoEng": 7118.0582,
    "pesoStill": 11189.737,
    "conecta": {
@@ -204,10 +204,10 @@
    ]
   },
   "RV": {
-   "eng": 10.580791,
+   "eng": 11.803983,
    "con": 8.1081081,
-   "ati": 30.10596,
-   "still": 18.85978,
+   "ati": 31.383726,
+   "still": 20.140764,
    "pesoEng": 15302.031,
    "pesoStill": 37109.328,
    "conecta": {
@@ -233,10 +233,10 @@
    ]
   },
   "IT": {
-   "eng": 14.423087,
+   "eng": 16.526811,
    "con": 7.6923077,
-   "ati": 28.349757,
-   "still": 25.334461,
+   "ati": 30.448505,
+   "still": 26.914004,
    "pesoEng": 2323.5561,
    "pesoStill": 35284.317,
    "conecta": {
@@ -262,10 +262,10 @@
    ]
   },
   "MO": {
-   "eng": 18.23757,
+   "eng": 19.447488,
    "con": 7.6923077,
-   "ati": 29.465173,
-   "still": 23.176949,
+   "ati": 30.711313,
+   "still": 24.160625,
    "pesoEng": 14002.709,
    "pesoStill": 8324.2481,
    "conecta": {
@@ -287,10 +287,10 @@
    ]
   },
   "GU": {
-   "eng": 16.602923,
+   "eng": 17.262731,
    "con": 11.111111,
-   "ati": 29.308043,
-   "still": 23.509959,
+   "ati": 29.937646,
+   "still": 24.232101,
    "pesoEng": 16770.014,
    "pesoStill": 53956.653,
    "conecta": {
@@ -312,10 +312,10 @@
    ]
   },
   "PO": {
-   "eng": 20.278642,
+   "eng": 20.407777,
    "con": 4.5454545,
-   "ati": 28.26054,
-   "still": 31.576505,
+   "ati": 28.777788,
+   "still": 32.072086,
    "pesoEng": 4738.9013,
    "pesoStill": 31833.111,
    "conecta": {
@@ -337,10 +337,10 @@
    ]
   },
   "UR": {
-   "eng": 21.67809,
+   "eng": 22.055749,
    "con": 6.8965517,
-   "ati": 32.038452,
-   "still": 26.937265,
+   "ati": 33.2125,
+   "still": 28.338943,
    "pesoEng": 11873.555,
    "pesoStill": 58129.398,
    "conecta": {
@@ -366,17 +366,17 @@
    ]
   },
   "RI": {
-   "eng": 15.242144,
-   "con": 0.0,
-   "ati": 32.006899,
-   "still": 22.865706,
+   "eng": 16.471261,
+   "con": 3.2258065,
+   "ati": 33.617309,
+   "still": 24.17357,
    "pesoEng": 13733.373,
    "pesoStill": 11459.557,
    "conecta": {
     "tipo": "missao",
-    "total": 0,
+    "total": 1,
     "nao": 0,
-    "online": 0,
+    "online": 1,
     "base": 31
    },
    "equipe": [
@@ -391,10 +391,10 @@
    ]
   },
   "PA": {
-   "eng": 21.822536,
+   "eng": 22.146436,
    "con": 15.625,
-   "ati": 28.214008,
-   "still": 24.291187,
+   "ati": 30.682734,
+   "still": 24.819342,
    "pesoEng": 21870.655,
    "pesoStill": 14666.709,
    "conecta": {
@@ -420,10 +420,10 @@
    ]
   },
   "DI": {
-   "eng": 21.387732,
+   "eng": 21.626726,
    "con": 16.666667,
-   "ati": 27.646078,
-   "still": 25.287284,
+   "ati": 29.028382,
+   "still": 26.439465,
    "pesoEng": 5941.916,
    "pesoStill": 22653.431,
    "conecta": {
@@ -1067,19 +1067,6 @@
    "visita": "Seg"
   },
   {
-   "pv": 1175904,
-   "cliente": "PIZZA HUT ANAPOLIS",
-   "gc": "AN",
-   "produto": "Del Valle Néctar Pêssego LT 290 ml",
-   "cod": 2161,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T29",
-   "sv": "Sv. An. 1",
-   "visita": "Seg - Qua"
-  },
-  {
    "pv": 1213208,
    "cliente": "VIA AMAZONAS",
    "gc": "AN",
@@ -1273,19 +1260,6 @@
    "rota": "A22",
    "sv": "Sv. An. 2",
    "visita": "Qua"
-  },
-  {
-   "pv": 1217119,
-   "cliente": "AMERICANAS S.A PIRENOPOLIS",
-   "gc": "AN",
-   "produto": "Del Valle Néctar Uva TP 1 L",
-   "cod": 1633,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T29",
-   "sv": "Sv. An. 1",
-   "visita": "Ter"
   },
   {
    "pv": 1204320,
@@ -3945,7 +3919,7 @@
    "gc": "G2",
    "produto": "Del Valle Néctar Pêssego LT 290 ml",
    "cod": 2161,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Sim",
    "obs": "",
    "rota": "216",
@@ -4335,7 +4309,7 @@
    "gc": "G2",
    "produto": "Kapo Uva TP 200 ml",
    "cod": 3594,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Sim",
    "obs": "",
    "rota": "211",
@@ -4621,7 +4595,7 @@
    "gc": "G2",
    "produto": "Kapo Morango TP 200 ml",
    "cod": 3602,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Não",
    "obs": "",
    "rota": "212",
@@ -4660,7 +4634,7 @@
    "gc": "G2",
    "produto": "Kapo Morango TP 200 ml",
    "cod": 3602,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Não",
    "obs": "",
    "rota": "212",
@@ -4673,7 +4647,7 @@
    "gc": "G2",
    "produto": "Kapo Morango TP 200 ml",
    "cod": 3602,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Não",
    "obs": "",
    "rota": "212",
@@ -5318,19 +5292,6 @@
    "visita": "Ter - Qui"
   },
   {
-   "pv": 1110023,
-   "cliente": "PAGUE MENOS AV GOIAS",
-   "gc": "G3",
-   "produto": "Powerade Frutas Tropicais PET 500 ml",
-   "cod": 3639,
-   "status": "pendente",
-   "b2b": "Sim",
-   "obs": "",
-   "rota": "T07",
-   "sv": "Sv. G3. 3",
-   "visita": "Ter - Qui"
-  },
-  {
    "pv": 1110015,
    "cliente": "PAGUE MENOS 5AV LT VILA NOVA",
    "gc": "G3",
@@ -5461,19 +5422,6 @@
    "visita": "Ter - Qui"
   },
   {
-   "pv": 1085978,
-   "cliente": "SUBWAY BUENO T7",
-   "gc": "G3",
-   "produto": "Del Valle Néctar Pêssego LT 290 ml",
-   "cod": 2161,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T07",
-   "sv": "Sv. G3. 3",
-   "visita": "Seg - Qua"
-  },
-  {
    "pv": 1048443,
    "cliente": "REST ZIZZI",
    "gc": "G3",
@@ -5484,19 +5432,6 @@
    "obs": "",
    "rota": "311",
    "sv": "Sv. G3. 1",
-   "visita": "Seg - Qua"
-  },
-  {
-   "pv": 1177867,
-   "cliente": "SODEXO SAVOY CANEDO",
-   "gc": "G3",
-   "produto": "Del Valle Néctar Pêssego LT 290 ml",
-   "cod": 2161,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T17",
-   "sv": "Sv. G3. 3",
    "visita": "Seg - Qua"
   },
   {
@@ -5511,19 +5446,6 @@
    "rota": "331",
    "sv": "Sv. G3. 3",
    "visita": "Seg - Ter - Qua - Qui - Sex"
-  },
-  {
-   "pv": 1211783,
-   "cliente": "BOBS PASSEIO DAS AGUAS",
-   "gc": "G3",
-   "produto": "Del Valle Néctar Uva LT 290 ml",
-   "cod": 2169,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T07",
-   "sv": "Sv. G3. 3",
-   "visita": "Qua - Sex"
   },
   {
    "pv": 1185252,
@@ -6826,19 +6748,6 @@
    "visita": "Ter"
   },
   {
-   "pv": 1185328,
-   "cliente": "AMERICANAS ITUMBIARA CENTRO",
-   "gc": "IT",
-   "produto": "Del Valle Néctar Uva TP 1 L",
-   "cod": 1633,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T35",
-   "sv": "Sv. It. 1",
-   "visita": "Sex"
-  },
-  {
    "pv": 1171294,
    "cliente": "DAMATA LEILOES",
    "gc": "IT",
@@ -7320,19 +7229,6 @@
    "visita": "Seg"
   },
   {
-   "pv": 1217169,
-   "cliente": "AMERICANAS S.A MORRINHOS",
-   "gc": "MO",
-   "produto": "Del Valle Néctar Pêssego TP 1 L",
-   "cod": 1630,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T40",
-   "sv": "Sv. Mo. 2",
-   "visita": "Qui"
-  },
-  {
    "pv": 1216174,
    "cliente": "BENDITA COMIDA",
    "gc": "MO",
@@ -7357,19 +7253,6 @@
    "rota": "M24",
    "sv": "Sv. Mo. 2",
    "visita": "Qui"
-  },
-  {
-   "pv": 1196533,
-   "cliente": "BOBS CALDAS NOVAS",
-   "gc": "MO",
-   "produto": "Kapo Morango TP 200 ml",
-   "cod": 3602,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T40",
-   "sv": "Sv. Mo. 2",
-   "visita": "Seg - Qui"
   },
   {
    "pv": 1018695,
@@ -9405,7 +9288,7 @@
    "gc": "RI",
    "produto": "Del Valle Néctar Uva TP 1 L",
    "cod": 1633,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Sim",
    "obs": "",
    "rota": "C13",
@@ -9957,19 +9840,6 @@
    "rota": "C11",
    "sv": "Sv. Ri. 1",
    "visita": "Ter"
-  },
-  {
-   "pv": 1217741,
-   "cliente": "BOBS GOIANESIA",
-   "gc": "RI",
-   "produto": "Kapo Uva TP 200 ml",
-   "cod": 3594,
-   "status": "pendente",
-   "b2b": "Não",
-   "obs": "",
-   "rota": "T59",
-   "sv": "Sv. Ri. 2",
-   "visita": "Ter - Sex"
   },
   {
    "pv": 1207887,
@@ -12063,6 +11933,136 @@
    "rota": "U24",
    "sv": "Sv. Ur. 2",
    "visita": "Qui"
+  },
+  {
+   "pv": 1007642,
+   "cliente": "LANC MINERAL",
+   "gc": "AN",
+   "produto": "Del Valle Néctar Pêssego LT 290 ml",
+   "cod": 2161,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "A35",
+   "sv": "SV. AN. 3",
+   "visita": "Ter"
+  },
+  {
+   "pv": 1215589,
+   "cliente": "EXECUTIVO RESTAURANTE",
+   "gc": "AN",
+   "produto": "Del Valle Néctar Pêssego LT 290 ml",
+   "cod": 2161,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "A35",
+   "sv": "SV. AN. 3",
+   "visita": "Ter"
+  },
+  {
+   "pv": 1073959,
+   "cliente": "LANCH PAULINHO",
+   "gc": "G3",
+   "produto": "Del Valle Néctar Goiaba Sem Açúcar LT 290 ml",
+   "cod": 2306,
+   "status": "pendente",
+   "b2b": "Sim",
+   "obs": "",
+   "rota": "313",
+   "sv": "SV. G3. 1",
+   "visita": "Qua - Sex"
+  },
+  {
+   "pv": 1211505,
+   "cliente": "DROGARIA NISSEI CAMPINAS FILIAL 350",
+   "gc": "G3",
+   "produto": "Del Valle Néctar Uva LT 290 ml",
+   "cod": 2169,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "331",
+   "sv": "SV. G3. 3",
+   "visita": "Qua - Sex"
+  },
+  {
+   "pv": 1211506,
+   "cliente": "DROGARIA NISSEI AV RIO BRANCO FILIA",
+   "gc": "G3",
+   "produto": "Powerade Frutas Tropicais PET 500 ml",
+   "cod": 3639,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "331",
+   "sv": "SV. G3. 3",
+   "visita": "Seg"
+  },
+  {
+   "pv": 1185291,
+   "cliente": "AMERICANAS APARECIDA SHOPPING",
+   "gc": "G3",
+   "produto": "Kapo Uva TP 200 ml",
+   "cod": 3594,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "331",
+   "sv": "SV. G3. 3",
+   "visita": "Seg - Qui"
+  },
+  {
+   "pv": 1170553,
+   "cliente": "MIX LANCHES",
+   "gc": "IT",
+   "produto": "Del Valle Néctar Pêssego TP 1 L",
+   "cod": 1630,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "I24",
+   "sv": "SV. IT. 2",
+   "visita": "Seg"
+  },
+  {
+   "pv": 1120640,
+   "cliente": "KITANDINHA DA ELIANA",
+   "gc": "MO",
+   "produto": "Del Valle Néctar Caju Sem Açúcar TP 1 L",
+   "cod": 2317,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "M14",
+   "sv": "SV. MO. 1",
+   "visita": "Seg"
+  },
+  {
+   "pv": 1130224,
+   "cliente": "QUITANDAS LANCHES",
+   "gc": "MO",
+   "produto": "Del Valle Néctar Caju Sem Açúcar TP 1 L",
+   "cod": 2317,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "M11",
+   "sv": "SV. MO. 1",
+   "visita": "Sex"
+  },
+  {
+   "pv": 1021657,
+   "cliente": "PEG PAG STA IZABEL",
+   "gc": "RI",
+   "produto": "Del Valle Frut Uva PET 1,5 L",
+   "cod": 2323,
+   "status": "pendente",
+   "b2b": "Não",
+   "obs": "",
+   "rota": "C13",
+   "sv": "SV. RI. 1",
+   "visita": "Seg"
   }
  ]
 }

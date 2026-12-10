@@ -3,9 +3,9 @@
  "mes": "2026-12",
  "ativa": "Powerade",
  "ativaAConfirmar": false,
- "dataVolume": "2026-12-10T15:00:07.000Z",
- "dataMissao": "2026-12-10T15:00:07.000Z",
- "geradoEm": "2026-12-10T15:00:39.000Z",
+ "dataVolume": "2026-12-10T15:05:27.000Z",
+ "dataMissao": "2026-12-10T15:05:27.000Z",
+ "geradoEm": "2026-12-10T15:05:44.000Z",
  "avisos": [],
  "gcs": {
   "G1": {
@@ -39,16 +39,16 @@
   },
   "G2": {
    "eng": 30.464842,
-   "con": 4.2553191,
+   "con": 6.3829787,
    "ati": 50.752056,
-   "still": 29.378522,
+   "still": 29.379436,
    "pesoEng": 32279.462,
    "pesoStill": 40091.91,
    "conecta": {
     "tipo": "missao",
-    "total": 2,
-    "nao": 0,
-    "online": 0,
+    "total": 3,
+    "nao": 1,
+    "online": 1,
     "base": 47
    },
    "equipe": [
@@ -69,8 +69,8 @@
   "G3": {
    "eng": 17.991434,
    "con": 6.3829787,
-   "ati": 20.574173,
-   "still": 29.136605,
+   "ati": 20.671578,
+   "still": 29.170857,
    "pesoEng": 1872.9889,
    "pesoStill": 17753.308,
    "conecta": {
@@ -98,8 +98,8 @@
   "AP": {
    "eng": 22.09077,
    "con": 8.4745763,
-   "ati": 49.3906,
-   "still": 42.881385,
+   "ati": 49.516019,
+   "still": 42.911509,
    "pesoEng": 3659.7414,
    "pesoStill": 24558.037,
    "conecta": {
@@ -177,8 +177,8 @@
   "SL": {
    "eng": 18.159884,
    "con": 0.0,
-   "ati": 31.867079,
-   "still": 24.183759,
+   "ati": 32.286572,
+   "still": 24.212243,
    "pesoEng": 7118.0582,
    "pesoStill": 11189.737,
    "conecta": {
@@ -207,7 +207,7 @@
    "eng": 8.9055551,
    "con": 8.1081081,
    "ati": 28.536774,
-   "still": 17.497428,
+   "still": 17.521559,
    "pesoEng": 15302.031,
    "pesoStill": 37109.328,
    "conecta": {
@@ -235,8 +235,8 @@
   "IT": {
    "eng": 13.943572,
    "con": 7.6923077,
-   "ati": 27.883369,
-   "still": 24.702183,
+   "ati": 27.916682,
+   "still": 24.706236,
    "pesoEng": 2323.5561,
    "pesoStill": 35284.317,
    "conecta": {
@@ -368,8 +368,8 @@
   "RI": {
    "eng": 14.715866,
    "con": 0.0,
-   "ati": 30.54289,
-   "still": 22.121321,
+   "ati": 30.908893,
+   "still": 22.158526,
    "pesoEng": 13733.373,
    "pesoStill": 11459.557,
    "conecta": {
@@ -391,10 +391,10 @@
    ]
   },
   "PA": {
-   "eng": 20.384707,
+   "eng": 20.429554,
    "con": 15.625,
-   "ati": 27.130792,
-   "still": 23.40714,
+   "ati": 27.143387,
+   "still": 23.429007,
    "pesoEng": 21870.655,
    "pesoStill": 14666.709,
    "conecta": {
@@ -4595,7 +4595,7 @@
    "gc": "G2",
    "produto": "Kapo Morango TP 200 ml",
    "cod": 3602,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Não",
    "obs": "",
    "rota": "214",

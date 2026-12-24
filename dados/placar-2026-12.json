@@ -3,16 +3,16 @@
  "mes": "2026-12",
  "ativa": "Powerade",
  "ativaAConfirmar": false,
- "dataVolume": "2026-12-23T19:05:10.000Z",
- "dataMissao": "2026-12-23T19:05:10.000Z",
- "geradoEm": "2026-12-23T19:05:30.000Z",
+ "dataVolume": "2026-12-24T11:12:10.000Z",
+ "dataMissao": "2026-12-24T11:12:10.000Z",
+ "geradoEm": "2026-12-24T11:12:29.000Z",
  "avisos": [],
  "gcs": {
   "G1": {
-   "eng": 32.019495,
+   "eng": 32.095053,
    "con": 12.0,
-   "ati": 58.331399,
-   "still": 64.227672,
+   "ati": 58.637088,
+   "still": 64.505475,
    "pesoEng": 18501.456,
    "pesoStill": 116511.68,
    "conecta": {
@@ -38,10 +38,10 @@
    ]
   },
   "G2": {
-   "eng": 72.497858,
+   "eng": 72.582987,
    "con": 108.51064,
-   "ati": 104.17609,
-   "still": 71.013512,
+   "ati": 112.13211,
+   "still": 75.759937,
    "pesoEng": 32279.462,
    "pesoStill": 40091.91,
    "conecta": {
@@ -67,10 +67,10 @@
    ]
   },
   "G3": {
-   "eng": 64.233229,
+   "eng": 64.456136,
    "con": 10.638298,
-   "ati": 68.15115,
-   "still": 77.870305,
+   "ati": 68.711234,
+   "still": 78.496835,
    "pesoEng": 1872.9889,
    "pesoStill": 17753.308,
    "conecta": {
@@ -96,10 +96,10 @@
    ]
   },
   "AP": {
-   "eng": 72.175052,
+   "eng": 74.922469,
    "con": 16.949153,
-   "ati": 107.61487,
-   "still": 96.311353,
+   "ati": 107.84557,
+   "still": 97.206376,
    "pesoEng": 3659.7414,
    "pesoStill": 24558.037,
    "conecta": {
@@ -125,10 +125,10 @@
    ]
   },
   "AN": {
-   "eng": 56.724934,
+   "eng": 56.996379,
    "con": 7.8947368,
-   "ati": 68.826589,
-   "still": 66.018252,
+   "ati": 69.40998,
+   "still": 66.137102,
    "pesoEng": 26390.558,
    "pesoStill": 52821.429,
    "conecta": {
@@ -157,7 +157,7 @@
    "eng": 7.8289967,
    "con": 5.6190431,
    "ati": 55.417661,
-   "still": 34.386205,
+   "still": 33.28374,
    "pesoEng": 12683.583,
    "pesoStill": 46420.183,
    "conecta": {
@@ -175,10 +175,10 @@
    ]
   },
   "SL": {
-   "eng": 54.215147,
+   "eng": 54.234828,
    "con": 3.5714286,
-   "ati": 90.869382,
-   "still": 65.551274,
+   "ati": 99.473479,
+   "still": 65.967444,
    "pesoEng": 7118.0582,
    "pesoStill": 11189.737,
    "conecta": {
@@ -204,17 +204,17 @@
    ]
   },
   "RV": {
-   "eng": 38.469296,
+   "eng": 39.21166,
    "con": 18.918919,
-   "ati": 102.10583,
-   "still": 65.868476,
+   "ati": 103.78649,
+   "still": 66.578259,
    "pesoEng": 15302.031,
    "pesoStill": 37109.328,
    "conecta": {
     "tipo": "missao",
     "total": 7,
     "nao": 0,
-    "online": 1,
+    "online": 0,
     "base": 37
    },
    "equipe": [
@@ -233,17 +233,17 @@
    ]
   },
   "IT": {
-   "eng": 70.200883,
+   "eng": 73.403521,
    "con": 53.846154,
-   "ati": 93.74924,
-   "still": 77.422127,
+   "ati": 97.413117,
+   "still": 82.255363,
    "pesoEng": 2323.5561,
    "pesoStill": 35284.317,
    "conecta": {
     "tipo": "missao",
     "total": 14,
     "nao": 1,
-    "online": 1,
+    "online": 0,
     "base": 26
    },
    "equipe": [
@@ -262,17 +262,17 @@
    ]
   },
   "MO": {
-   "eng": 50.944553,
-   "con": 15.384615,
-   "ati": 84.720144,
-   "still": 65.460842,
+   "eng": 51.569001,
+   "con": 19.230769,
+   "ati": 87.091708,
+   "still": 67.344287,
    "pesoEng": 14002.709,
    "pesoStill": 8324.2481,
    "conecta": {
     "tipo": "missao",
-    "total": 4,
+    "total": 5,
     "nao": 1,
-    "online": 1,
+    "online": 2,
     "base": 26
    },
    "equipe": [
@@ -287,10 +287,10 @@
    ]
   },
   "GU": {
-   "eng": 68.277534,
+   "eng": 68.323938,
    "con": 22.222222,
-   "ati": 102.26246,
-   "still": 79.128687,
+   "ati": 101.69572,
+   "still": 79.634598,
    "pesoEng": 16770.014,
    "pesoStill": 53956.653,
    "conecta": {
@@ -314,8 +314,8 @@
   "PO": {
    "eng": 49.443555,
    "con": 4.5454545,
-   "ati": 91.488276,
-   "still": 71.843736,
+   "ati": 91.81715,
+   "still": 72.24871,
    "pesoEng": 4738.9013,
    "pesoStill": 31833.111,
    "conecta": {
@@ -337,10 +337,10 @@
    ]
   },
   "UR": {
-   "eng": 54.513762,
+   "eng": 54.662685,
    "con": 20.689655,
-   "ati": 80.848269,
-   "still": 75.42622,
+   "ati": 81.396158,
+   "still": 75.695009,
    "pesoEng": 11873.555,
    "pesoStill": 58129.398,
    "conecta": {
@@ -366,10 +366,10 @@
    ]
   },
   "RI": {
-   "eng": 54.772057,
+   "eng": 56.055409,
    "con": 9.6774194,
-   "ati": 89.346336,
-   "still": 67.265233,
+   "ati": 90.645368,
+   "still": 68.709648,
    "pesoEng": 13733.373,
    "pesoStill": 11459.557,
    "conecta": {
@@ -391,17 +391,17 @@
    ]
   },
   "PA": {
-   "eng": 75.622813,
+   "eng": 75.132216,
    "con": 53.125,
-   "ati": 104.53405,
-   "still": 75.717454,
+   "ati": 104.18328,
+   "still": 75.463883,
    "pesoEng": 21870.655,
    "pesoStill": 14666.709,
    "conecta": {
     "tipo": "missao",
     "total": 34,
     "nao": 5,
-    "online": 4,
+    "online": 0,
     "base": 64
    },
    "equipe": [
@@ -420,17 +420,17 @@
    ]
   },
   "DI": {
-   "eng": 54.21903,
+   "eng": 55.806311,
    "con": 27.777778,
-   "ati": 73.255588,
-   "still": 58.675127,
+   "ati": 73.514509,
+   "still": 59.14031,
    "pesoEng": 5941.916,
    "pesoStill": 22653.431,
    "conecta": {
     "tipo": "missao",
     "total": 5,
     "nao": 0,
-    "online": 1,
+    "online": 0,
     "base": 18
    },
    "equipe": [
@@ -2736,7 +2736,7 @@
    "gc": "DI",
    "produto": "Powerade Frutas Tropicais PET 500 ml",
    "cod": 3639,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "D14",
@@ -6623,7 +6623,7 @@
    "gc": "IT",
    "produto": "Kapo Uva TP 200 ml",
    "cod": 3594,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "I25",
@@ -6831,7 +6831,7 @@
    "gc": "MO",
    "produto": "Del Valle Frut Uva PET 1,5 L",
    "cod": 2323,
-   "status": "pendente",
+   "status": "online",
    "b2b": "Sim",
    "obs": "",
    "rota": "M14",
@@ -7494,7 +7494,7 @@
    "gc": "PA",
    "produto": "Kapo Maracujá TP 200 ml",
    "cod": 3604,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "P32",
@@ -7832,7 +7832,7 @@
    "gc": "PA",
    "produto": "Kapo Morango TP 200 ml",
    "cod": 3602,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "P23",
@@ -8430,7 +8430,7 @@
    "gc": "PA",
    "produto": "Kapo Morango TP 200 ml",
    "cod": 3602,
-   "status": "online",
+   "status": "d1",
    "b2b": "Não",
    "obs": "",
    "rota": "P14",
@@ -8586,7 +8586,7 @@
    "gc": "PA",
    "produto": "Powerade Mix PET 500 ml",
    "cod": 3631,
-   "status": "online",
+   "status": "d1",
    "b2b": "Não",
    "obs": "",
    "rota": "P14",
@@ -10016,7 +10016,7 @@
    "gc": "RV",
    "produto": "Del Valle Néctar Caju Sem Açúcar TP 1 L",
    "cod": 2317,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "R21",

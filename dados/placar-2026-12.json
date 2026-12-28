@@ -3,16 +3,16 @@
  "mes": "2026-12",
  "ativa": "Powerade",
  "ativaAConfirmar": false,
- "dataVolume": "2026-12-24T16:25:00.000Z",
- "dataMissao": "2026-12-24T16:25:00.000Z",
- "geradoEm": "2026-12-24T16:25:21.000Z",
+ "dataVolume": "2026-12-28T11:06:41.000Z",
+ "dataMissao": "2026-12-28T11:06:41.000Z",
+ "geradoEm": "2026-12-28T11:14:01.000Z",
  "avisos": [],
  "gcs": {
   "G1": {
-   "eng": 34.601068,
+   "eng": 34.727373,
    "con": 12.0,
-   "ati": 62.686247,
-   "still": 68.053262,
+   "ati": 62.627953,
+   "still": 67.433886,
    "pesoEng": 18501.456,
    "pesoStill": 116511.68,
    "conecta": {
@@ -38,10 +38,10 @@
    ]
   },
   "G2": {
-   "eng": 81.789055,
+   "eng": 81.631026,
    "con": 108.51064,
-   "ati": 132.2419,
-   "still": 84.811445,
+   "ati": 132.18594,
+   "still": 82.931169,
    "pesoEng": 32279.462,
    "pesoStill": 40091.91,
    "conecta": {
@@ -67,17 +67,17 @@
    ]
   },
   "G3": {
-   "eng": 66.492092,
+   "eng": 66.001648,
    "con": 12.765957,
-   "ati": 69.95301,
-   "still": 85.717942,
+   "ati": 69.879956,
+   "still": 85.664009,
    "pesoEng": 1872.9889,
    "pesoStill": 17753.308,
    "conecta": {
     "tipo": "missao",
     "total": 6,
     "nao": 0,
-    "online": 1,
+    "online": 0,
     "base": 47
    },
    "equipe": [
@@ -96,10 +96,10 @@
    ]
   },
   "AP": {
-   "eng": 76.535858,
+   "eng": 75.767039,
    "con": 16.949153,
-   "ati": 111.99316,
-   "still": 103.19931,
+   "ati": 111.69937,
+   "still": 100.79246,
    "pesoEng": 3659.7414,
    "pesoStill": 24558.037,
    "conecta": {
@@ -125,10 +125,10 @@
    ]
   },
   "AN": {
-   "eng": 60.044232,
+   "eng": 60.765357,
    "con": 7.8947368,
-   "ati": 86.363146,
-   "still": 76.2188,
+   "ati": 84.35605,
+   "still": 76.335542,
    "pesoEng": 26390.558,
    "pesoStill": 52821.429,
    "conecta": {
@@ -157,7 +157,7 @@
    "eng": 36.675491,
    "con": 5.6190431,
    "ati": 76.950349,
-   "still": 57.03127,
+   "still": 56.937243,
    "pesoEng": 12683.583,
    "pesoStill": 46420.183,
    "conecta": {
@@ -175,10 +175,10 @@
    ]
   },
   "SL": {
-   "eng": 54.856008,
+   "eng": 55.360832,
    "con": 3.5714286,
-   "ati": 103.33568,
-   "still": 70.729382,
+   "ati": 103.50362,
+   "still": 68.908842,
    "pesoEng": 7118.0582,
    "pesoStill": 11189.737,
    "conecta": {
@@ -204,17 +204,17 @@
    ]
   },
   "RV": {
-   "eng": 40.831367,
+   "eng": 40.810277,
    "con": 21.621622,
-   "ati": 107.88737,
-   "still": 68.868191,
+   "ati": 108.29074,
+   "still": 68.963417,
    "pesoEng": 15302.031,
    "pesoStill": 37109.328,
    "conecta": {
     "tipo": "missao",
     "total": 8,
     "nao": 0,
-    "online": 1,
+    "online": 0,
     "base": 37
    },
    "equipe": [
@@ -233,10 +233,10 @@
    ]
   },
   "IT": {
-   "eng": 74.582333,
+   "eng": 74.469509,
    "con": 53.846154,
    "ati": 100.47685,
-   "still": 83.861569,
+   "still": 83.805584,
    "pesoEng": 2323.5561,
    "pesoStill": 35284.317,
    "conecta": {
@@ -262,17 +262,17 @@
    ]
   },
   "MO": {
-   "eng": 56.937708,
+   "eng": 57.159822,
    "con": 19.230769,
-   "ati": 107.95353,
-   "still": 75.956321,
+   "ati": 108.5967,
+   "still": 76.126286,
    "pesoEng": 14002.709,
    "pesoStill": 8324.2481,
    "conecta": {
     "tipo": "missao",
     "total": 5,
     "nao": 1,
-    "online": 2,
+    "online": 0,
     "base": 26
    },
    "equipe": [
@@ -287,10 +287,10 @@
    ]
   },
   "GU": {
-   "eng": 72.955111,
+   "eng": 73.032069,
    "con": 22.222222,
-   "ati": 108.39463,
-   "still": 84.151047,
+   "ati": 108.64609,
+   "still": 84.183381,
    "pesoEng": 16770.014,
    "pesoStill": 53956.653,
    "conecta": {
@@ -312,10 +312,10 @@
    ]
   },
   "PO": {
-   "eng": 50.408055,
+   "eng": 50.444373,
    "con": 4.5454545,
-   "ati": 94.448992,
-   "still": 74.391959,
+   "ati": 94.167425,
+   "still": 74.668727,
    "pesoEng": 4738.9013,
    "pesoStill": 31833.111,
    "conecta": {
@@ -337,10 +337,10 @@
    ]
   },
   "UR": {
-   "eng": 56.202949,
+   "eng": 56.434973,
    "con": 20.689655,
-   "ati": 84.030376,
-   "still": 78.222227,
+   "ati": 84.291275,
+   "still": 78.349049,
    "pesoEng": 11873.555,
    "pesoStill": 58129.398,
    "conecta": {
@@ -366,10 +366,10 @@
    ]
   },
   "RI": {
-   "eng": 57.3905,
+   "eng": 59.269274,
    "con": 9.6774194,
-   "ati": 94.030005,
-   "still": 71.302323,
+   "ati": 95.090638,
+   "still": 72.675133,
    "pesoEng": 13733.373,
    "pesoStill": 11459.557,
    "conecta": {
@@ -391,10 +391,10 @@
    ]
   },
   "PA": {
-   "eng": 80.035522,
+   "eng": 82.314161,
    "con": 53.125,
-   "ati": 111.62028,
-   "still": 79.058239,
+   "ati": 111.74582,
+   "still": 79.404475,
    "pesoEng": 21870.655,
    "pesoStill": 14666.709,
    "conecta": {
@@ -420,10 +420,10 @@
    ]
   },
   "DI": {
-   "eng": 60.990424,
+   "eng": 59.64816,
    "con": 27.777778,
-   "ati": 78.434011,
-   "still": 63.307051,
+   "ati": 81.36906,
+   "still": 62.6333,
    "pesoEng": 5941.916,
    "pesoStill": 22653.431,
    "conecta": {
@@ -5050,7 +5050,7 @@
    "gc": "G3",
    "produto": "Del Valle Néctar Pêssego LT 290 ml",
    "cod": 2161,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "315",
@@ -6831,7 +6831,7 @@
    "gc": "MO",
    "produto": "Del Valle Frut Uva PET 1,5 L",
    "cod": 2323,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "M14",
@@ -6948,7 +6948,7 @@
    "gc": "MO",
    "produto": "Del Valle Néctar Pêssego LT 290 ml",
    "cod": 2161,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "M14",
@@ -10198,7 +10198,7 @@
    "gc": "RV",
    "produto": "Del Valle Néctar Pêssego TP 1 L",
    "cod": 1630,
-   "status": "online",
+   "status": "d1",
    "b2b": "Sim",
    "obs": "",
    "rota": "R13",
